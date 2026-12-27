@@ -1,5 +1,7 @@
 # 🛒 EDokan - Full Stack E-Commerce Platform
 
+**Live demo:** [https://project-cse-2200-ui.vercel.app/](https://project-cse-2200-ui.vercel.app/)
+
 EDokan is a modern full-stack e-commerce platform built to provide a seamless online shopping experience. It includes secure authentication, role-based dashboards, shopping cart management, order processing, and an integrated payment system.
 
 ---
@@ -79,3 +81,7 @@ Thanks to all team members for their valuable contributions throughout the devel
 ---
 
 Made with ❤️ by Team EDokan
+
+---
+
+[My portfolio](https://portfolio-lac-omega-lepimsczrp.vercel.app/) | [GitHub](https://github.com/NoobCrow) | [LinkedIn](https://linkedin.com/in/labibfarhan)
